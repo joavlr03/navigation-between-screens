@@ -1,11 +1,13 @@
 package joavlr03.com.github.navigationbetweenscreens.screens
 
-import androidx.compose.foundation.background
+import androidx.activity.ComponentActivity
+import  androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.ui.Modifier
 import androidx.compose.runtime.Composable
@@ -14,10 +16,11 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.navigation.NavController
 
 
 @Composable
-fun LoginScreen(modifier: Modifier = Modifier) {
+fun LoginScreen(modifier: Modifier = Modifier, navController: NavController) {
     Box(
         modifier = modifier
             .fillMaxSize()
@@ -32,7 +35,7 @@ fun LoginScreen(modifier: Modifier = Modifier) {
             color = Color.White
         )
         Button(
-            onClick = { /*TODO*/ },
+            onClick = {navController.navigate("Menu")},
             colors = ButtonDefaults.buttonColors(Color.White),
             modifier = Modifier.align(Alignment.Center)
         ) {
@@ -44,4 +47,7 @@ fun LoginScreen(modifier: Modifier = Modifier) {
 
         }
     }
+
+
 }
+
